@@ -1,0 +1,26 @@
+pending_task:
+  title: "Write tests"
+  description: "Cover all controller actions"
+  status: 0
+  due_date: 2026-06-01
+
+in_progress_task:
+  title: "Build API"
+  description: "REST endpoints for tasks"
+  status: 1
+  due_date: 2026-05-20
+
+done_task:
+  title: "Set up project"
+  description: "Initialize Rails app"
+  status: 2
+  due_date: 2026-05-01
+
+no_description_task:
+  title: "Minimal task"
+  status: 0
+
+no_due_date_task:
+  title: "Open-ended task"
+  description: "No deadline"
+  status: 0
